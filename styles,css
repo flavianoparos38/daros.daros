@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daros Serviços</title>
+
+<!-- Fonte moderna -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* CORES */
+body{
+  background:#000;
+  color:#FFD700;
+}
+
+/* CONTAINER */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+/* HEADER */
+header{
+  background:#222;
+  color:#FFD700;
+  text-align:center;
+  padding:30px 20px;
+  border-bottom: 3px solid #FFD700;
+}
+
+header h1{
+  font-size:36px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+header p{
+  margin-top:10px;
+  font-size:18px;
+  font-weight:500;
+}
+
+/* HERO */
+.hero{
+  background:#111;
+  color:#FFD700;
+  border-radius:20px;
+  padding:50px 20px;
+  margin:30px 0;
+  text-align:center;
+  box-shadow:0 0 15px rgba(255,215,0,0.3);
+}
+
+.hero h2{
+  font-size:32px;
+  margin-bottom:15px;
+  text-transform: uppercase;
+}
+
+.hero p{
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* BOTÃO */
+.botao{
+  display:inline-block;
+  margin-top:25px;
+  background: linear-gradient(90deg, #FFD700, #FFC107);
+  color:#000;
+  padding:15px 35px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  box-shadow: 0 5px 15px rgba(255,215,0,0.3);
+  transition: all 0.4s ease;
+}
+
+.botao:hover{
+  transform: scale(1.1) rotate(-1deg);
+  box-shadow: 0 10px 25px rgba(255,215,0,0.5);
+}
+
+/* INFO */
+.info{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+  margin:40px 0;
+}
+
+.box{
+  background:#111;
+  color:#FFD700;
+  width:230px;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 0 12px rgba(255,215,0,0.3);
+  font-weight:600;
+  transition: all 0.3s ease;
+}
+
+.box:hover{
+  transform: translateY(-5px);
+  box-shadow:0 0 20px rgba(255,215,0,0.5);
+}
+
+/* SERVICOS */
+.servicos{
+  text-align:center;
+  margin:40px 0;
+}
+
+.servicos h2{
+  margin-bottom:30px;
+  font-size:28px;
+  font-weight:700;
+  text-transform: uppercase;
+}
+
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.card{
+  background:#111;
+  color:#FFD700;
+  width:250px;
+  padding:30px 20px;
+  border-radius:15px;
+  box-shadow:0 0 12px rgba(255,215,0,0.3);
+  font-weight:500;
+  text-align:center;
+  transition: all 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+  box-shadow:0 0 20px rgba(255,215,0,0.5);
+}
+
+/* Ícones nos cards */
+.card::before{
+  content:"💡";
+  display:block;
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+/* DEPOIMENTO */
+.depoimento{
+  background:#222;
+  color:#FFD700;
+  padding:40px 30px;
+  border-left:5px solid #FFD700;
+  border-radius:15px;
+  text-align:center;
+  margin:40px 0;
+  font-style:italic;
+  font-weight:500;
+  box-shadow:0 0 12px rgba(255,215,0,0.2);
+}
+
+/* FOOTER */
+footer{
+  background:#222;
+  color:#FFD700;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+  border-top:3px solid #FFD700;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25d366;
+  color:white;
+  padding:18px 22px;
+  border-radius:50%;
+  text-decoration:none;
+  font-size:24px;
+  box-shadow:0 0 12px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.whatsapp:hover{
+  transform: scale(1.2);
+  box-shadow:0 0 20px rgba(37,211,102,0.5);
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .info{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .cards{
+    flex-direction:column;
+    align-items:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Daros Serviços</h1>
+  <p>Montagem de Móveis e Serviços Residenciais</p>
+</header>
+
+<div class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Qualidade, Confiança e Agilidade</h2>
+    <p>Mais de 10 anos de experiência em serviços residenciais na Serra - ES</p>
+    <a class="botao" href="https://wa.me/5527997283361" target="_blank">
+      Solicitar Orçamento Agora
+    </a>
+  </section>
+
+  <!-- INFO -->
+  <section class="info">
+    <div class="box">📍 Serra - ES</div>
+    <div class="box">⏰ 08:00 às 18:00</div>
+    <div class="box">⭐ 10 Anos de Experiência</div>
+    <div class="box">✔️ Serviço Garantido</div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos">
+    <h2>Meus Serviços</h2>
+    <div class="cards">
+      <div class="card">Montagem e desmontagem de móveis</div>
+      <div class="card">Instalação de suporte de TV</div>
+      <div class="card">Instalação de cortinas</div>
+      <div class="card">Pequenos reparos residenciais</div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTO -->
+  <section class="depoimento">
+    “Serviço rápido, bem feito e com ótimo atendimento. Recomendo com certeza!”
+    <br><br>
+    — Cliente da Serra - ES
+  </section>
+
+</div>
+
+<footer>
+  © 2026 Daros Serviços — Todos os direitos reservados
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5527997283361" target="_blank">💬</a>
+
+</body>
+</html>

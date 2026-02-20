@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Montagem de móveis, instalação de suporte de TV, cortinas e reparos residenciais. Atendimento rápido e profissional.">
+
+<title>Daros Serviços</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#fff;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#111;
+padding:15px;
+text-align:center;
+border-bottom:1px solid #333;
+z-index:1000;
+}
+
+nav a{
+color:#fff;
+margin:0 15px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* HEADER */
+header{
+margin-top:70px;
+text-align:center;
+padding:40px;
+background:#111;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+/* HERO */
+.hero{
+background:#111;
+padding:60px 20px;
+border-radius:20px;
+text-align:center;
+margin:30px 0;
+box-shadow:0 0 20px rgba(255,255,255,0.05);
+}
+
+.botao{
+background:#fff;
+color:#000;
+padding:15px 35px;
+border-radius:10px;
+text-decoration:none;
+display:inline-block;
+margin-top:20px;
+font-weight:700;
+}
+
+/* CARDS */
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+margin:40px 0;
+}
+
+.card{
+background:#111;
+padding:25px;
+border-radius:15px;
+width:240px;
+border:1px solid #333;
+text-align:center;
+}
+
+/* AVALIAÇÕES */
+.avaliacoes{
+text-align:center;
+margin:50px 0;
+}
+
+.estrelas{
+color:#FFD700;
+font-size:22px;
+}
+
+/* FORM */
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border-radius:8px;
+border:none;
+}
+
+button{
+padding:15px;
+background:#fff;
+color:#000;
+border:none;
+border-radius:10px;
+font-weight:700;
+cursor:pointer;
+}
+
+/* MAPA */
+iframe{
+width:100%;
+height:300px;
+border:none;
+border-radius:15px;
+margin-top:20px;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+padding:20px;
+text-align:center;
+margin-top:40px;
+color:#aaa;
+}
+
+/* BOTÕES FLUTUANTES */
+.float-btn{
+position:fixed;
+right:20px;
+width:55px;
+height:55px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 0 15px rgba(0,0,0,0.4);
+z-index:999;
+}
+
+.whats{ bottom:20px; background:#25d366; }
+.tel{ bottom:90px; background:#007bff; }
+.orc{ bottom:160px; background:#ffffff; color:#000; font-weight:700; }
+.topo{ bottom:230px; background:#444; cursor:pointer; }
+
+.float-btn:hover{
+transform:scale(1.12);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#servicos">Serviços</a>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<header id="inicio">
+<h1>Daros Serviços</h1>
+<p>Montagem de Móveis e Serviços Residenciais</p>
+</header>
+
+<div class="container">
+
+<section class="hero">
+<h2>Qualidade e Confiança</h2>
+<p>Mais de 10 anos de experiência</p>
+
+<a class="botao"
+href="https://wa.me/5527997283361?text=Olá%20quero%20um%20orçamento"
+target="_blank">
+Solicitar Orçamento
+</a>
+</section>
+
+<h2 id="servicos">Serviços</h2>
+<div class="cards">
+<div class="card">Montagem de móveis</div>
+<div class="card">Instalação suporte TV</div>
+<div class="card">Instalação cortinas</div>
+<div class="card">Reparos residenciais</div>
+</div>
+
+<section id="avaliacoes" class="avaliacoes">
+<h2>Avaliações de Clientes</h2>
+
+<p>
+<span class="estrelas">★★★★★</span><br>
+Excelente serviço, muito profissional!
+</p>
+
+<br>
+
+<p>
+<span class="estrelas">★★★★★</span><br>
+Montagem perfeita e rápida.
+</p>
+
+</section>
+
+<h2 id="contato">Solicitar Orçamento</h2>
+
+<form>
+<input type="text" placeholder="Seu nome" required>
+<input type="tel" placeholder="Telefone">
+<textarea placeholder="Descreva o serviço"></textarea>
+<button>Enviar</button>
+</form>
+
+<h2>Área de Atendimento</h2>
+
+<iframe src="https://maps.google.com/maps?q=serra%20es&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</div>
+
+<footer>
+© 2026 Daros Serviços
+</footer>
+
+<!-- BOTÕES FLUTUANTES -->
+
+<a class="float-btn whats"
+href="https://wa.me/5527997283361?text=Olá%20vim%20pelo%20site"
+target="_blank">💬</a>
+
+<a class="float-btn tel"
+href="tel:+5527997283361">📞</a>
+
+<a class="float-btn orc"
+href="#contato">R$</a>
+
+<div class="float-btn topo"
+onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+</body>
+</html>
